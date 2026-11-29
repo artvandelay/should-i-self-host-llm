@@ -369,6 +369,15 @@
     "family": "allam"
   },
   {
+    "params_b": 7,
+    "active_b": null,
+    "name": "UI-TARS 7B ",
+    "arch": "dense",
+    "source": "models.dev:regex",
+    "last_seen": "2025-07-22",
+    "family": "ui-tars"
+  },
+  {
     "params_b": 7.129,
     "active_b": null,
     "name": "Reka Edge",
@@ -742,7 +751,7 @@
     "name": "Qwen: Qwen3 14B",
     "arch": "dense",
     "source": "models.dev:regex",
-    "last_seen": "2026-03-15",
+    "last_seen": "2025-04-28",
     "family": "qwen"
   },
   {
@@ -1066,7 +1075,7 @@
     "name": "Qwen3 30B A3B Thinking 2507",
     "arch": "moe",
     "source": "models.dev:regex_moe",
-    "last_seen": "2025-07-30",
+    "last_seen": "2026-02-25",
     "family": "qwen"
   },
   {
@@ -1659,7 +1668,7 @@
     "name": "Qwen3-Next 80B-A3B Instruct",
     "arch": "moe",
     "source": "models.dev:regex_moe",
-    "last_seen": "2025-11-25",
+    "last_seen": "2025-09",
     "family": "qwen"
   },
   {
@@ -1941,10 +1950,10 @@
   {
     "params_b": 235,
     "active_b": 22,
-    "name": "Qwen3 235B-A22B Instruct 2507",
+    "name": "Qwen3 235B-A22B Thinking 2507",
     "arch": "moe",
     "source": "models.dev:regex_moe",
-    "last_seen": "2025-09-18",
+    "last_seen": "2025-07-25",
     "family": "qwen"
   },
   {
@@ -2194,8 +2203,8 @@
     "params_b": 501,
     "active_b": 23,
     "name": "Beam 1.0 501B A23B",
-    "arch": "dense",
-    "source": "models.dev:regex",
+    "arch": "moe",
+    "source": "models.dev:regex_moe",
     "last_seen": "2026-10-16",
     "family": "beam"
   },
@@ -2216,6 +2225,15 @@
     "source": "models.dev:regex_moe",
     "last_seen": "2026-06-04",
     "family": "nemotron-ultra-free"
+  },
+  {
+    "params_b": 552.845,
+    "active_b": null,
+    "name": "Inkling",
+    "arch": "dense",
+    "source": "models.dev:hf",
+    "last_seen": "2026-07-15",
+    "family": "inkling"
   },
   {
     "params_b": 572.121,
@@ -2316,6 +2334,15 @@
     "family": "deepseek-r"
   },
   {
+    "params_b": 684.49,
+    "active_b": null,
+    "name": "DeepSeek R1T2 Chimera",
+    "arch": "dense",
+    "source": "models.dev:hf",
+    "last_seen": "2025-07-02",
+    "family": "chimera"
+  },
+  {
     "params_b": 684.531,
     "active_b": null,
     "name": "DeepSeek R1 0528",
@@ -2334,18 +2361,9 @@
     "family": "deepseek"
   },
   {
-    "params_b": 744,
-    "active_b": null,
-    "name": "GLM-5.3",
-    "arch": "dense",
-    "source": "models.dev:regex",
-    "last_seen": "2026-08-14",
-    "family": "glm"
-  },
-  {
     "params_b": 753.33,
     "active_b": null,
-    "name": "GLM 5.3",
+    "name": "GLM-5.3",
     "arch": "dense",
     "source": "models.dev:hf",
     "last_seen": "2026-08-14",
@@ -2404,15 +2422,6 @@
     "source": "models.dev:regex_moe",
     "last_seen": "2026-10-15",
     "family": "muse-spark"
-  },
-  {
-    "params_b": 952.378,
-    "active_b": null,
-    "name": "Inkling",
-    "arch": "dense",
-    "source": "models.dev:hf",
-    "last_seen": "2026-07-15",
-    "family": "inkling"
   },
   {
     "params_b": 1023.183,

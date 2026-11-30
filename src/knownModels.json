@@ -176,7 +176,7 @@
     "name": "Llama 3.2 3B Instruct",
     "arch": "dense",
     "source": "models.dev:regex",
-    "last_seen": "2025-01-01",
+    "last_seen": "2024-09-25",
     "family": "llama"
   },
   {
@@ -603,6 +603,15 @@
     "family": "nemotron-nano"
   },
   {
+    "params_b": 9.269,
+    "active_b": null,
+    "name": "Moondream 3 Preview",
+    "arch": "dense",
+    "source": "models.dev:hf",
+    "last_seen": "2026-10-15",
+    "family": "moondream"
+  },
+  {
     "params_b": 10.293,
     "active_b": null,
     "name": "GLM-4.6V-Flash",
@@ -953,15 +962,6 @@
     "family": "cydonia"
   },
   {
-    "params_b": 24,
-    "active_b": null,
-    "name": "Voxtral Small 24B",
-    "arch": "dense",
-    "source": "models.dev:regex",
-    "last_seen": "2025-03-01",
-    "family": "voxtral-transcribe"
-  },
-  {
     "params_b": 26,
     "active_b": 4,
     "name": "Gemma 4 26B A4B Chimera X Heretic",
@@ -1021,7 +1021,7 @@
     "name": "DaisyRose 27B",
     "arch": "dense",
     "source": "models.dev:regex",
-    "last_seen": "2026-11-20",
+    "last_seen": "2026-11-21",
     "family": "other"
   },
   {
@@ -1136,8 +1136,8 @@
     "params_b": 30,
     "active_b": 3,
     "name": "Nemotron 3.5 Lightning 30B A3B",
-    "arch": "dense",
-    "source": "models.dev:regex",
+    "arch": "moe",
+    "source": "models.dev:regex_moe",
     "last_seen": "2026-08-11",
     "family": "nemotron-lightning"
   },
@@ -1668,7 +1668,7 @@
     "name": "Qwen3-Next 80B-A3B Instruct",
     "arch": "moe",
     "source": "models.dev:regex_moe",
-    "last_seen": "2025-09",
+    "last_seen": "2025-11-25",
     "family": "qwen"
   },
   {
@@ -1950,10 +1950,10 @@
   {
     "params_b": 235,
     "active_b": 22,
-    "name": "Qwen3 235B-A22B Thinking 2507",
+    "name": "Qwen3 235B-A22B Instruct 2507",
     "arch": "moe",
     "source": "models.dev:regex_moe",
-    "last_seen": "2025-07-25",
+    "last_seen": "2025-09-18",
     "family": "qwen"
   },
   {
@@ -1986,10 +1986,10 @@
   {
     "params_b": 290.945,
     "active_b": null,
-    "name": "DeepSeek V4 Flash 0731",
+    "name": "DeepSeek V4 Flash",
     "arch": "dense",
     "source": "models.dev:hf",
-    "last_seen": "2026-07-31",
+    "last_seen": "2026-04-24",
     "family": "deepseek-flash"
   },
   {
@@ -2018,6 +2018,15 @@
     "source": "models.dev:regex_moe",
     "last_seen": "2025-06-30",
     "family": "ernie"
+  },
+  {
+    "params_b": 304.18,
+    "active_b": null,
+    "name": "DeepSeek V4 Flash 0731",
+    "arch": "dense",
+    "source": "models.dev:hf",
+    "last_seen": "2026-07-31",
+    "family": "deepseek-flash"
   },
   {
     "params_b": 309.767,
@@ -2061,7 +2070,7 @@
     "name": "Motif 3",
     "arch": "dense",
     "source": "models.dev:hf",
-    "last_seen": "2026-08-07",
+    "last_seen": "2026-11-02",
     "family": "motif"
   },
   {
@@ -2203,8 +2212,8 @@
     "params_b": 501,
     "active_b": 23,
     "name": "Beam 1.0 501B A23B",
-    "arch": "moe",
-    "source": "models.dev:regex_moe",
+    "arch": "dense",
+    "source": "models.dev:regex",
     "last_seen": "2026-10-16",
     "family": "beam"
   },
@@ -2225,6 +2234,15 @@
     "source": "models.dev:regex_moe",
     "last_seen": "2026-06-04",
     "family": "nemotron-ultra-free"
+  },
+  {
+    "params_b": 552,
+    "active_b": null,
+    "name": "DeepSeek V4.1 Flash",
+    "arch": "dense",
+    "source": "models.dev:regex",
+    "last_seen": "2026-09-10",
+    "family": "deepseek-flash"
   },
   {
     "params_b": 552.845,
@@ -2361,11 +2379,11 @@
     "family": "deepseek"
   },
   {
-    "params_b": 753.33,
+    "params_b": 744,
     "active_b": null,
     "name": "GLM-5.3",
     "arch": "dense",
-    "source": "models.dev:hf",
+    "source": "models.dev:regex",
     "last_seen": "2026-08-14",
     "family": "glm"
   },

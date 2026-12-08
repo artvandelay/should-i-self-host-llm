@@ -104,7 +104,7 @@
     "name": "LFM3-1.7B (free)",
     "arch": "dense",
     "source": "models.dev:regex",
-    "last_seen": "2026-11-06",
+    "last_seen": "2026-10-27",
     "family": "lfm-free"
   },
   {
@@ -805,7 +805,7 @@
     "name": "Llama 4 Maverick 17B 128E Instruct",
     "arch": "dense",
     "source": "models.dev:regex",
-    "last_seen": "2025-04-05",
+    "last_seen": "2025-04-29",
     "family": "llama"
   },
   {
@@ -1192,7 +1192,7 @@
     "name": "Qwen3-Coder 30B-A3B Instruct",
     "arch": "moe",
     "source": "models.dev:regex_moe",
-    "last_seen": "2025-09-18",
+    "last_seen": "2025-07-31",
     "family": "qwen-coder"
   },
   {
@@ -1977,10 +1977,10 @@
   {
     "params_b": 235,
     "active_b": 22,
-    "name": "Qwen3 235B-A22B Instruct 2507",
+    "name": "Qwen3 235B A22b Thinking 2507",
     "arch": "moe",
     "source": "models.dev:regex_moe",
-    "last_seen": "2025-09-18",
+    "last_seen": "2025-07-25",
     "family": "qwen"
   },
   {
@@ -2013,10 +2013,10 @@
   {
     "params_b": 290.945,
     "active_b": null,
-    "name": "DeepSeek V4 Flash 0731",
+    "name": "DeepSeek V4 Flash",
     "arch": "dense",
     "source": "models.dev:hf",
-    "last_seen": "2026-07-31",
+    "last_seen": "2026-04-24",
     "family": "deepseek-flash"
   },
   {
@@ -2029,6 +2029,15 @@
     "family": "hy"
   },
   {
+    "params_b": 299.559,
+    "active_b": null,
+    "name": "ERNIE-5.5-Flash-Preview",
+    "arch": "dense",
+    "source": "models.dev:hf",
+    "last_seen": "2026-11-10",
+    "family": "ernie"
+  },
+  {
     "params_b": 300,
     "active_b": 47,
     "name": "Baidu: ERNIE 4.5 300B A47B ",
@@ -2038,13 +2047,13 @@
     "family": "other"
   },
   {
-    "params_b": 300,
-    "active_b": 47,
-    "name": "ERNIE 4.5 300B A47B",
-    "arch": "moe",
-    "source": "models.dev:regex_moe",
-    "last_seen": "2025-06-30",
-    "family": "ernie"
+    "params_b": 304.18,
+    "active_b": null,
+    "name": "DeepSeek V4 Flash 0731",
+    "arch": "dense",
+    "source": "models.dev:hf",
+    "last_seen": "2026-07-31",
+    "family": "deepseek-flash"
   },
   {
     "params_b": 309.767,
@@ -2230,8 +2239,8 @@
     "params_b": 501,
     "active_b": 23,
     "name": "Beam 1.0 501B A23B",
-    "arch": "dense",
-    "source": "models.dev:regex",
+    "arch": "moe",
+    "source": "models.dev:regex_moe",
     "last_seen": "2026-10-16",
     "family": "beam"
   },
@@ -2379,6 +2388,15 @@
     "family": "deepseek"
   },
   {
+    "params_b": 744,
+    "active_b": null,
+    "name": "GLM-5.3",
+    "arch": "dense",
+    "source": "models.dev:regex",
+    "last_seen": "2026-08-14",
+    "family": "glm"
+  },
+  {
     "params_b": 753.33,
     "active_b": null,
     "name": "GLM 5.3",
@@ -2388,12 +2406,12 @@
     "family": "glm"
   },
   {
-    "params_b": 754,
+    "params_b": 753.864,
     "active_b": null,
-    "name": "GLM-5.3",
+    "name": "GLM-5.1",
     "arch": "dense",
-    "source": "models.dev:regex",
-    "last_seen": "2026-08-14",
+    "source": "models.dev:hf",
+    "last_seen": "2026-04-07",
     "family": "glm"
   },
   {

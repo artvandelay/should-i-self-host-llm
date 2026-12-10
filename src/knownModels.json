@@ -1192,7 +1192,7 @@
     "name": "Qwen3-Coder 30B-A3B Instruct",
     "arch": "moe",
     "source": "models.dev:regex_moe",
-    "last_seen": "2025-07-31",
+    "last_seen": "2025-09-18",
     "family": "qwen-coder"
   },
   {
@@ -1450,10 +1450,10 @@
   {
     "params_b": 35,
     "active_b": 3,
-    "name": "Qwen4 35B A3B Uncensored TEE",
+    "name": "Qwen4 35B A3B Abliterated (DealignAI)",
     "arch": "moe",
     "source": "models.dev:regex_moe",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-10",
     "family": "other"
   },
   {
@@ -1686,7 +1686,7 @@
     "name": "Qwen3-Next 80B-A3B Instruct",
     "arch": "moe",
     "source": "models.dev:regex_moe",
-    "last_seen": "2025-09",
+    "last_seen": "2025-11-25",
     "family": "qwen"
   },
   {
@@ -1977,10 +1977,10 @@
   {
     "params_b": 235,
     "active_b": 22,
-    "name": "Qwen3 235B A22b Thinking 2507",
+    "name": "Qwen3 235B-A22B Instruct 2507",
     "arch": "moe",
     "source": "models.dev:regex_moe",
-    "last_seen": "2025-07-25",
+    "last_seen": "2025-09-18",
     "family": "qwen"
   },
   {
@@ -2013,10 +2013,10 @@
   {
     "params_b": 290.945,
     "active_b": null,
-    "name": "DeepSeek V4 Flash 0731",
+    "name": "DeepSeek V4 Flash",
     "arch": "dense",
     "source": "models.dev:hf",
-    "last_seen": "2026-07-31",
+    "last_seen": "2026-04-24",
     "family": "deepseek-flash"
   },
   {
@@ -2045,6 +2045,15 @@
     "source": "models.dev:regex_moe",
     "last_seen": "2026-01",
     "family": "other"
+  },
+  {
+    "params_b": 304.18,
+    "active_b": null,
+    "name": "DeepSeek V4 Flash 0731",
+    "arch": "dense",
+    "source": "models.dev:hf",
+    "last_seen": "2026-07-31",
+    "family": "deepseek-flash"
   },
   {
     "params_b": 309.767,
@@ -2230,8 +2239,8 @@
     "params_b": 501,
     "active_b": 23,
     "name": "Beam 1.0 501B A23B",
-    "arch": "dense",
-    "source": "models.dev:regex",
+    "arch": "moe",
+    "source": "models.dev:regex_moe",
     "last_seen": "2026-10-16",
     "family": "beam"
   },
@@ -2386,15 +2395,6 @@
     "source": "models.dev:hf",
     "last_seen": "2025-12-01",
     "family": "deepseek"
-  },
-  {
-    "params_b": 744,
-    "active_b": null,
-    "name": "GLM-5.2",
-    "arch": "dense",
-    "source": "models.dev:regex",
-    "last_seen": "2026-06-13",
-    "family": "glm"
   },
   {
     "params_b": 753.33,

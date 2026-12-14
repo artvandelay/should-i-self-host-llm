@@ -971,15 +971,6 @@
     "family": "cydonia"
   },
   {
-    "params_b": 24,
-    "active_b": null,
-    "name": "Voxtral Small 24B",
-    "arch": "dense",
-    "source": "models.dev:regex",
-    "last_seen": "2025-03-01",
-    "family": "voxtral-transcribe"
-  },
-  {
     "params_b": 26,
     "active_b": 4,
     "name": "Gemma 4 26B A4B Chimera X Heretic",
@@ -2281,6 +2272,15 @@
     "family": "deepseek-flash"
   },
   {
+    "params_b": 552.845,
+    "active_b": null,
+    "name": "Inkling",
+    "arch": "dense",
+    "source": "models.dev:hf",
+    "last_seen": "2026-07-15",
+    "family": "inkling"
+  },
+  {
     "params_b": 572.121,
     "active_b": null,
     "name": "Ling 3.1 Flash 1019",
@@ -2408,10 +2408,10 @@
   {
     "params_b": 744,
     "active_b": null,
-    "name": "GLM-5.3",
+    "name": "GLM-5.2",
     "arch": "dense",
     "source": "models.dev:regex",
-    "last_seen": "2026-08-14",
+    "last_seen": "2026-06-16",
     "family": "glm"
   },
   {
@@ -2424,12 +2424,12 @@
     "family": "glm"
   },
   {
-    "params_b": 753.864,
+    "params_b": 754,
     "active_b": null,
-    "name": "zai-org/GLM-5.1",
+    "name": "GLM-5.3",
     "arch": "dense",
-    "source": "models.dev:hf",
-    "last_seen": "2026-04-07",
+    "source": "models.dev:regex",
+    "last_seen": "2026-08-14",
     "family": "glm"
   },
   {
@@ -2476,15 +2476,6 @@
     "source": "models.dev:regex_moe",
     "last_seen": "2026-10-15",
     "family": "muse-spark"
-  },
-  {
-    "params_b": 952.378,
-    "active_b": null,
-    "name": "Inkling",
-    "arch": "dense",
-    "source": "models.dev:hf",
-    "last_seen": "2026-07-15",
-    "family": "inkling"
   },
   {
     "params_b": 1023.183,

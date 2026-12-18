@@ -176,7 +176,7 @@
     "name": "Llama 3.2 3B Instruct",
     "arch": "dense",
     "source": "models.dev:regex",
-    "last_seen": "2025-01-01",
+    "last_seen": "2024-09-25",
     "family": "llama"
   },
   {
@@ -1201,7 +1201,7 @@
     "name": "Qwen3-Coder 30B-A3B Instruct",
     "arch": "moe",
     "source": "models.dev:regex_moe",
-    "last_seen": "2025-09-18",
+    "last_seen": "2025-07-31",
     "family": "qwen-coder"
   },
   {
@@ -2047,6 +2047,15 @@
     "family": "inkling-small"
   },
   {
+    "params_b": 290.945,
+    "active_b": null,
+    "name": "DeepSeek V4 Flash 0731",
+    "arch": "dense",
+    "source": "models.dev:hf",
+    "last_seen": "2026-07-31",
+    "family": "deepseek-flash"
+  },
+  {
     "params_b": 298.786,
     "active_b": null,
     "name": "Hy3",
@@ -2072,15 +2081,6 @@
     "source": "models.dev:regex_moe",
     "last_seen": "2026-01",
     "family": "other"
-  },
-  {
-    "params_b": 304.18,
-    "active_b": null,
-    "name": "DeepSeek V4 Flash 0731",
-    "arch": "dense",
-    "source": "models.dev:hf",
-    "last_seen": "2026-07-31",
-    "family": "deepseek-flash"
   },
   {
     "params_b": 309.767,
@@ -2299,6 +2299,15 @@
     "family": "deepseek-flash"
   },
   {
+    "params_b": 552.845,
+    "active_b": null,
+    "name": "Inkling",
+    "arch": "dense",
+    "source": "models.dev:hf",
+    "last_seen": "2026-07-15",
+    "family": "inkling"
+  },
+  {
     "params_b": 572.121,
     "active_b": null,
     "name": "Ling 3.1 Flash 1019",
@@ -2494,15 +2503,6 @@
     "source": "models.dev:regex_moe",
     "last_seen": "2026-10-15",
     "family": "muse-spark"
-  },
-  {
-    "params_b": 952.378,
-    "active_b": null,
-    "name": "Inkling",
-    "arch": "dense",
-    "source": "models.dev:hf",
-    "last_seen": "2026-07-15",
-    "family": "inkling"
   },
   {
     "params_b": 1023.183,

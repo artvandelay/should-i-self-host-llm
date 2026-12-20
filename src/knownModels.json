@@ -612,6 +612,15 @@
     "family": "nemotron-nano"
   },
   {
+    "params_b": 9,
+    "active_b": null,
+    "name": "SN120 I 9B TEE",
+    "arch": "dense",
+    "source": "models.dev:regex",
+    "last_seen": "2026-12-18",
+    "family": "affine"
+  },
+  {
     "params_b": 9.269,
     "active_b": null,
     "name": "Moondream 3 Preview",
@@ -1054,10 +1063,10 @@
   {
     "params_b": 27,
     "active_b": null,
-    "name": "Qwen 3.8 27B Synthia",
+    "name": "Qwen3.8 27B Uncensored",
     "arch": "dense",
     "source": "models.dev:regex",
-    "last_seen": "2026-10-05",
+    "last_seen": "2026-11-05",
     "family": "qwen"
   },
   {
@@ -1153,10 +1162,10 @@
   {
     "params_b": 30,
     "active_b": null,
-    "name": "Muse Glimmer 30B",
+    "name": "Muse Glimmer 1.5",
     "arch": "dense",
     "source": "models.dev:regex",
-    "last_seen": "2026-08-10",
+    "last_seen": "2026-12-18",
     "family": "muse-glimmer"
   },
   {
@@ -1704,7 +1713,7 @@
     "name": "Qwen3-Next 80B-A3B Instruct",
     "arch": "moe",
     "source": "models.dev:regex_moe",
-    "last_seen": "2025-11-25",
+    "last_seen": "2025-09",
     "family": "qwen"
   },
   {
@@ -2056,6 +2065,15 @@
     "family": "inkling-small"
   },
   {
+    "params_b": 290.945,
+    "active_b": null,
+    "name": "DeepSeek V4 Flash",
+    "arch": "dense",
+    "source": "models.dev:hf",
+    "last_seen": "2026-04-24",
+    "family": "deepseek-flash"
+  },
+  {
     "params_b": 298.786,
     "active_b": null,
     "name": "Hy3",
@@ -2317,15 +2335,6 @@
     "family": "deepseek-flash"
   },
   {
-    "params_b": 552.845,
-    "active_b": null,
-    "name": "Inkling",
-    "arch": "dense",
-    "source": "models.dev:hf",
-    "last_seen": "2026-07-15",
-    "family": "inkling"
-  },
-  {
     "params_b": 572.121,
     "active_b": null,
     "name": "Ling 3.1 Flash 1019",
@@ -2530,6 +2539,15 @@
     "source": "models.dev:regex_moe",
     "last_seen": "2026-10-15",
     "family": "muse-spark"
+  },
+  {
+    "params_b": 952.378,
+    "active_b": null,
+    "name": "Inkling",
+    "arch": "dense",
+    "source": "models.dev:hf",
+    "last_seen": "2026-07-15",
+    "family": "inkling"
   },
   {
     "params_b": 1023.183,

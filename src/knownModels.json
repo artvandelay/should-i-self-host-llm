@@ -27,6 +27,15 @@
     "family": "other"
   },
   {
+    "params_b": 0.5,
+    "active_b": null,
+    "name": "Qwen2.5-Coder-0.5B",
+    "arch": "dense",
+    "source": "models.dev:regex",
+    "last_seen": "2024-11-12",
+    "family": "qwen-coder"
+  },
+  {
     "params_b": 0.8,
     "active_b": null,
     "name": "Qwen3.5 0.8B",
@@ -176,7 +185,7 @@
     "name": "Llama 3.2 3B Instruct",
     "arch": "dense",
     "source": "models.dev:regex",
-    "last_seen": "2024-09-25",
+    "last_seen": "2025-01-01",
     "family": "llama"
   },
   {
@@ -268,6 +277,15 @@
     "source": "models.dev:regex",
     "last_seen": "2026-10-23",
     "family": "nemotron-bolt"
+  },
+  {
+    "params_b": 4,
+    "active_b": null,
+    "name": "Molmo 3 4B",
+    "arch": "dense",
+    "source": "models.dev:regex",
+    "last_seen": "2026-11-24",
+    "family": "molmo"
   },
   {
     "params_b": 5,
@@ -1063,10 +1081,10 @@
   {
     "params_b": 27,
     "active_b": null,
-    "name": "Qwen3.8 27B Uncensored",
+    "name": "Qwen3.8 27B Abliterated",
     "arch": "dense",
     "source": "models.dev:regex",
-    "last_seen": "2026-11-05",
+    "last_seen": "2026-12-20",
     "family": "qwen"
   },
   {
@@ -1995,7 +2013,7 @@
   {
     "params_b": 220.251,
     "active_b": null,
-    "name": "Hy4 flash",
+    "name": "Tencent Hy4 Flash",
     "arch": "dense",
     "source": "models.dev:hf",
     "last_seen": "2026-11-16",
@@ -2031,10 +2049,10 @@
   {
     "params_b": 235,
     "active_b": 22,
-    "name": "Qwen3 235B-A22B Instruct 2507",
+    "name": "Qwen3 235B A22b Thinking 2507",
     "arch": "moe",
     "source": "models.dev:regex_moe",
-    "last_seen": "2025-09-18",
+    "last_seen": "2025-07-25",
     "family": "qwen"
   },
   {
@@ -2067,10 +2085,10 @@
   {
     "params_b": 290.945,
     "active_b": null,
-    "name": "DeepSeek V4 Flash",
+    "name": "DeepSeek V4 Flash 0731",
     "arch": "dense",
     "source": "models.dev:hf",
-    "last_seen": "2026-04-24",
+    "last_seen": "2026-07-31",
     "family": "deepseek-flash"
   },
   {
@@ -2103,11 +2121,11 @@
   {
     "params_b": 304.18,
     "active_b": null,
-    "name": "DeepSeek V4 Flash 0731",
+    "name": "Smaug Flash",
     "arch": "dense",
     "source": "models.dev:hf",
-    "last_seen": "2026-07-31",
-    "family": "deepseek-flash"
+    "last_seen": "2026-09-10",
+    "family": "smaug-flash"
   },
   {
     "params_b": 309.767,
@@ -2302,8 +2320,8 @@
     "params_b": 501,
     "active_b": 23,
     "name": "Beam 1.0 501B A23B",
-    "arch": "dense",
-    "source": "models.dev:regex",
+    "arch": "moe",
+    "source": "models.dev:regex_moe",
     "last_seen": "2026-10-16",
     "family": "beam"
   },
@@ -2460,15 +2478,6 @@
     "family": "deepseek"
   },
   {
-    "params_b": 744,
-    "active_b": null,
-    "name": "GLM-5.3",
-    "arch": "dense",
-    "source": "models.dev:regex",
-    "last_seen": "2026-08-14",
-    "family": "glm"
-  },
-  {
     "params_b": 748.98,
     "active_b": null,
     "name": "Nex-IC",
@@ -2487,12 +2496,12 @@
     "family": "glm"
   },
   {
-    "params_b": 753.864,
+    "params_b": 754,
     "active_b": null,
-    "name": "GLM-5",
+    "name": "GLM-5.3",
     "arch": "dense",
-    "source": "models.dev:hf",
-    "last_seen": "2026-02-12",
+    "source": "models.dev:regex",
+    "last_seen": "2026-08-14",
     "family": "glm"
   },
   {

@@ -1190,8 +1190,8 @@
     "params_b": 30,
     "active_b": 3,
     "name": "Nemotron 3.5 Lightning 30B A3B",
-    "arch": "dense",
-    "source": "models.dev:regex",
+    "arch": "moe",
+    "source": "models.dev:regex_moe",
     "last_seen": "2026-08-11",
     "family": "nemotron-lightning"
   },
@@ -1219,7 +1219,7 @@
     "name": "Qwen3-Coder 30B-A3B Instruct",
     "arch": "moe",
     "source": "models.dev:regex_moe",
-    "last_seen": "2025-09-18",
+    "last_seen": "2025-07-31",
     "family": "qwen-coder"
   },
   {
@@ -1713,7 +1713,7 @@
     "name": "Qwen3-Next 80B-A3B Instruct",
     "arch": "moe",
     "source": "models.dev:regex_moe",
-    "last_seen": "2025-09",
+    "last_seen": "2025-11-25",
     "family": "qwen"
   },
   {
@@ -1993,12 +1993,12 @@
     "family": "command-a-plus"
   },
   {
-    "params_b": 220.251,
+    "params_b": 220.258,
     "active_b": null,
-    "name": "Tencent Hy4 Flash",
+    "name": "Hy4.1 Flash (Tencent Cloud)",
     "arch": "dense",
     "source": "models.dev:hf",
-    "last_seen": "2026-11-16",
+    "last_seen": "2026-12-24",
     "family": "hy-flash"
   },
   {
@@ -2085,10 +2085,10 @@
   {
     "params_b": 290.945,
     "active_b": null,
-    "name": "DeepSeek V4 Flash",
+    "name": "DeepSeek V4 Flash 0731",
     "arch": "dense",
     "source": "models.dev:hf",
-    "last_seen": "2026-04-24",
+    "last_seen": "2026-07-31",
     "family": "deepseek-flash"
   },
   {
@@ -2117,15 +2117,6 @@
     "source": "models.dev:regex_moe",
     "last_seen": "2026-01",
     "family": "other"
-  },
-  {
-    "params_b": 304.18,
-    "active_b": null,
-    "name": "DeepSeek V4 Flash 0731",
-    "arch": "dense",
-    "source": "models.dev:hf",
-    "last_seen": "2026-07-31",
-    "family": "deepseek-flash"
   },
   {
     "params_b": 304.18,
@@ -2367,7 +2358,7 @@
     "name": "Ling 3.1 Flash 1019",
     "arch": "dense",
     "source": "models.dev:hf",
-    "last_seen": "2026-09-29",
+    "last_seen": "2026-10-30",
     "family": "ling-flash"
   },
   {

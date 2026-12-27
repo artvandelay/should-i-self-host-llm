@@ -989,15 +989,6 @@
     "family": "cydonia"
   },
   {
-    "params_b": 24,
-    "active_b": null,
-    "name": "Voxtral Small 24B",
-    "arch": "dense",
-    "source": "models.dev:regex",
-    "last_seen": "2025-03-01",
-    "family": "voxtral-transcribe"
-  },
-  {
     "params_b": 26,
     "active_b": 4,
     "name": "Gemma 4 26B A4B Chimera X Heretic",
@@ -1190,8 +1181,8 @@
     "params_b": 30,
     "active_b": 3,
     "name": "Nemotron 3.5 Lightning 30B A3B",
-    "arch": "dense",
-    "source": "models.dev:regex",
+    "arch": "moe",
+    "source": "models.dev:regex_moe",
     "last_seen": "2026-08-11",
     "family": "nemotron-lightning"
   },
@@ -1219,7 +1210,7 @@
     "name": "Qwen3-Coder 30B-A3B Instruct",
     "arch": "moe",
     "source": "models.dev:regex_moe",
-    "last_seen": "2025-07-31",
+    "last_seen": "2025-09-18",
     "family": "qwen-coder"
   },
   {
@@ -2002,15 +1993,6 @@
     "family": "hy-flash"
   },
   {
-    "params_b": 220.258,
-    "active_b": null,
-    "name": "Hy4.1 flash",
-    "arch": "dense",
-    "source": "models.dev:hf",
-    "last_seen": "2026-12-24",
-    "family": "other"
-  },
-  {
     "params_b": 220.491,
     "active_b": null,
     "name": "MiniMax-M3.1-Flash",
@@ -2329,8 +2311,8 @@
     "params_b": 501,
     "active_b": 23,
     "name": "Beam 1.0 501B A23B",
-    "arch": "dense",
-    "source": "models.dev:regex",
+    "arch": "moe",
+    "source": "models.dev:regex_moe",
     "last_seen": "2026-10-16",
     "family": "beam"
   },
@@ -2362,12 +2344,21 @@
     "family": "deepseek-flash"
   },
   {
+    "params_b": 564.465,
+    "active_b": null,
+    "name": "Ling 3.3 Flash",
+    "arch": "dense",
+    "source": "models.dev:hf",
+    "last_seen": "2026-12-26",
+    "family": "ling-flash"
+  },
+  {
     "params_b": 572.121,
     "active_b": null,
     "name": "Ling 3.1 Flash 1019",
     "arch": "dense",
     "source": "models.dev:hf",
-    "last_seen": "2026-10-30",
+    "last_seen": "2026-09-29",
     "family": "ling-flash"
   },
   {
@@ -2489,10 +2480,10 @@
   {
     "params_b": 744,
     "active_b": null,
-    "name": "GLM-5.3",
+    "name": "GLM-5.2",
     "arch": "dense",
     "source": "models.dev:regex",
-    "last_seen": "2026-08-14",
+    "last_seen": "2026-06-16",
     "family": "glm"
   },
   {

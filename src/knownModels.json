@@ -185,7 +185,7 @@
     "name": "Llama 3.2 3B Instruct",
     "arch": "dense",
     "source": "models.dev:regex",
-    "last_seen": "2025-01-01",
+    "last_seen": "2024-09-25",
     "family": "llama"
   },
   {
@@ -832,7 +832,7 @@
     "name": "Llama 4 Maverick 17B 128E Instruct",
     "arch": "dense",
     "source": "models.dev:regex",
-    "last_seen": "2025-04-29",
+    "last_seen": "2025-04-05",
     "family": "llama"
   },
   {
@@ -1219,7 +1219,7 @@
     "name": "Qwen3-Coder 30B-A3B Instruct",
     "arch": "moe",
     "source": "models.dev:regex_moe",
-    "last_seen": "2025-07-31",
+    "last_seen": "2025-09-18",
     "family": "qwen-coder"
   },
   {
@@ -1713,7 +1713,7 @@
     "name": "Qwen3-Next 80B-A3B Instruct",
     "arch": "moe",
     "source": "models.dev:regex_moe",
-    "last_seen": "2025-09",
+    "last_seen": "2025-11-25",
     "family": "qwen"
   },
   {
@@ -2311,8 +2311,8 @@
     "params_b": 501,
     "active_b": 23,
     "name": "Beam 1.0 501B A23B",
-    "arch": "moe",
-    "source": "models.dev:regex_moe",
+    "arch": "dense",
+    "source": "models.dev:regex",
     "last_seen": "2026-10-16",
     "family": "beam"
   },
@@ -2358,7 +2358,7 @@
     "name": "Ling 3.1 Flash 1019",
     "arch": "dense",
     "source": "models.dev:hf",
-    "last_seen": "2026-09-29",
+    "last_seen": "2026-10-30",
     "family": "ling-flash"
   },
   {
